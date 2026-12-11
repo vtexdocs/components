@@ -7461,12 +7461,302 @@ var pt_default = {
   "ask_assistant.sources": "Fontes"
 };
 
+// src/messages/de.json
+var de_default = {
+  "feedback_section.question": "War das hilfreich?",
+  "feedback_section.response": "Vielen Dank f\xFCr Ihr Feedback!",
+  "feedback_section.positive": "Ja",
+  "feedback_section.negative": "Nein",
+  "feedback_section.edit": "\xC4nderungen vorschlagen (GitHub)",
+  "feedback_section.followup_placeholder": "Erz\xE4hlen Sie uns mehr (optional)",
+  "feedback_section.followup_email_placeholder": "Geben Sie Ihre E-Mail-Adresse an, wenn Sie eine Antwort w\xFCnschen (optional)",
+  "feedback_section.followup_send": "Senden",
+  "feedback_section.followup_skip": "\xDCberspringen",
+  "feedback_section.followup_success": "Vielen Dank f\xFCr Ihr ausf\xFChrliches Feedback!",
+  "feedback_section.followup_error": "Ihr Feedback konnte nicht gesendet werden. Bitte versuchen Sie es erneut.",
+  "feedback_modal.button": "Feedback senden",
+  "feedback_modal.title": "Feedback senden",
+  "feedback_modal.description": "Teilen Sie uns Vorschl\xE4ge, gefundene Probleme oder Ideen zur Verbesserung unserer Dokumentation mit.",
+  "feedback_modal.success": "Vielen Dank! Ihr Feedback ist bei uns eingegangen.",
+  "feedback_modal.error": "Ihr Feedback konnte leider nicht gesendet werden. Bitte versuchen Sie es sp\xE4ter erneut.",
+  "feedback_modal.article": "Artikel",
+  "feedback_modal.message": "Nachricht",
+  "feedback_modal.type": "Art des Feedbacks",
+  "feedback_modal.name": "Name",
+  "feedback_modal.email": "E-Mail",
+  "feedback_modal.cancel": "Abbrechen",
+  "feedback_modal.submit": "Senden",
+  "feedback_modal.submitting": "Wird gesendet...",
+  "feedback_modal.close": "Dialog schlie\xDFen",
+  "feedback_modal.done": "Fertig",
+  "feedback_modal.message_placeholder": "Beschreiben Sie Ihren Vorschlag, Ihre Frage oder Ihr Problem...",
+  "feedback_modal.name_placeholder": "Ihr Name",
+  "feedback_modal.email_placeholder": "name@beispiel.de",
+  "feedback_modal.type.incorrect": "Falsche Informationen",
+  "feedback_modal.type.page_not_found": "Seite nicht gefunden",
+  "feedback_modal.type.content_improvement": "Inhaltliche Verbesserung",
+  "feedback_modal.type.new_documentation": "Neue Dokumentation",
+  "feedback_modal.type.other": "Sonstiges Feedback zur Dokumentation",
+  "search_input.empty": "Keine Ergebnisse gefunden. Versuchen Sie es mit anderen Suchbegriffen.",
+  "search_input.placeholder": "Suchen",
+  "search_input.copy_link": "Link kopieren",
+  "search_input.copied": "Kopiert",
+  "heading_link.copy": "Link kopieren",
+  "heading_link.copied": "Kopiert",
+  "search_input.open_new_tab": "In neuem Tab \xF6ffnen",
+  "search_input.clear": "Suche l\xF6schen",
+  "search_input.navigate": "Navigieren",
+  "search_input.open": "\xD6ffnen",
+  "search_input.close": "Schlie\xDFen",
+  "search_input.open_search": "Suchen",
+  "search_results.showing": "Angezeigt werden",
+  "search_results.results_for": "Ergebnisse f\xFCr",
+  "search_results.in": "in",
+  "search_results.all_lowercase": "allen Ergebnissen",
+  "sidebar_search.placeholder": "Nach Artikeltitel filtern",
+  "sidebar_search.empty": "Keine Ergebnisse gefunden",
+  "search_input.see_all": "Alle Ergebnisse anzeigen",
+  "search_results.summary": 'Angezeigt werden {count} Ergebnisse f\xFCr "{keyword}" in {section}',
+  "search_results.all": "Alle Ergebnisse",
+  "search_card.in": "In",
+  "image.error_loading": "Beim Laden des Bildes ist ein Fehler aufgetreten",
+  api_reference_sidebar_filter_clear: "Alle zur\xFCcksetzen",
+  api_reference_sidebar_filter: "Filtern nach",
+  "cookie_bar.title": "Wir verwenden Cookies",
+  "cookie_bar.description": "Diese Website verwendet Cookies, um die Navigation zu verbessern, die Nutzung zu analysieren und unsere Marketingma\xDFnahmen zu unterst\xFCtzen.",
+  "cookie_bar.accept": "Zustimmen",
+  "cookie_bar.decline": "Ablehnen",
+  "landing_page_subscription.title": "Bleiben Sie bei der VTEX-Dokumentation auf dem Laufenden",
+  "landing_page_subscription.description": "Abonnieren Sie unseren monatlichen Newsletter, um Informationen zu den neuesten Ank\xFCndigungen, Versionshinweisen und neu ver\xF6ffentlichten Artikeln zu erhalten.",
+  "landing_page_newsletter.Button": "Abonnieren",
+  "subscription_list.api_key_error": "Der API-Schl\xFCssel f\xFCr den Newsletter ist nicht definiert",
+  "subscription_list.invalid_email": "Ung\xFCltige E-Mail-Adresse. Bitte versuchen Sie es mit einer anderen.",
+  "subscription_list.success": "Sie haben den Newsletter erfolgreich abonniert!",
+  "subscription_list.error": "Das Abonnement konnte leider nicht abgeschlossen werden. Bitte versuchen Sie es sp\xE4ter erneut.",
+  "subscription_list.privacy_notice": "Mit dem Abonnieren unseres Newsletters akzeptieren Sie unsere",
+  "subscription_list.privacy_policy_link": "Datenschutzerkl\xE4rung",
+  "on_this_page.title": "Auf dieser Seite",
+  "contributors.title": "Mitwirkende",
+  "contributors.toggle_less": "Weniger anzeigen",
+  "contributors.toggle_more": "+ {count} Mitwirkende",
+  "contributors.photo_alt": "Foto von {name}",
+  "footer.github": "GitHub",
+  "footer.developer_portal": "Developer Portal",
+  "footer.help_center": "Help Center",
+  "footer.community": "Community",
+  "footer.feedback": "Feedback",
+  "header.docs": "Men\xFC",
+  "header.feedback": "Feedback",
+  "header.admin_tools": "Admin-Tools",
+  "header.home_aria": "Zur\xFCck zur Startseite",
+  "documentation_reading_time.text": "{minutes} Min. Lesezeit",
+  "date_text.created": "Ver\xF6ffentlicht am",
+  "date_text.updated": "Zuletzt aktualisiert am",
+  "date_text.last_update": "Letzte Aktualisierung:",
+  "article_pagination.previous": "Zur\xFCck",
+  "article_pagination.next": "Weiter",
+  "see_also_section.title": "Siehe auch",
+  "article_indexing.see_more": "Mehr anzeigen",
+  "insert_account_name.placeholder": "Kontoname",
+  "insert_account_name.button": "Zur Dokumentation wechseln",
+  "insert_account_name.tooltip": "Dokumentationsseite im VTEX-Adminbereich anzeigen",
+  "insert_account_name.error": "Der Kontoname ist erforderlich",
+  "ask_ai.copy": "Markdown kopieren",
+  "ask_ai.view": "Markdown anzeigen",
+  "ask_ai.copied": "Kopiert",
+  "ask_assistant.button": "Assistent",
+  "ask_assistant.title": "Assistent",
+  "ask_assistant.hero_title": "Wie kann ich Ihnen helfen?",
+  "ask_assistant.hero_subtitle": "Erhalten Sie Antworten aus der VTEX-Dokumentation.",
+  "ask_assistant.placeholder": "Stellen Sie eine Frage...",
+  "ask_assistant.examples": "Beispiele:",
+  "ask_assistant.send": "Senden",
+  "ask_assistant.close": "Schlie\xDFen",
+  "ask_assistant.clear": "Neuer Chat",
+  "ask_assistant.history": "Verlauf",
+  "ask_assistant.history_clear": "l\xF6schen",
+  "ask_assistant.expand": "Erweitern",
+  "ask_assistant.collapse": "Reduzieren",
+  "ask_assistant.copy": "Kopieren",
+  "ask_assistant.copied": "Kopiert",
+  "ask_assistant.regenerate": "Neu generieren",
+  "ask_assistant.helpful": "Hilfreich",
+  "ask_assistant.not_helpful": "Nicht hilfreich",
+  "ask_assistant.error": "Der Assistent ist nicht erreichbar. Bitte versuchen Sie es erneut.",
+  "ask_assistant.searching": "Wird gesucht...",
+  "ask_assistant.searching_docs": "Dokumentation wird durchsucht",
+  "ask_assistant.searching_endpoints": "Endpunkte werden durchsucht",
+  "ask_assistant.reading_endpoints": "Endpunktdetails werden gelesen",
+  "ask_assistant.reading_document": "Dokument wird gelesen",
+  "ask_assistant.read_file": "1 Datei gelesen",
+  "ask_assistant.read_files": "{count} Dateien gelesen",
+  "ask_assistant.found_endpoint": "1 Endpunkt gefunden",
+  "ask_assistant.found_endpoints": "{count} Endpunkte gefunden",
+  "ask_assistant.tool": "Tool",
+  "ask_assistant.process_running": "Wird verarbeitet...",
+  "ask_assistant.process_completed": "Vorgang abgeschlossen ({count} Schritte)",
+  "ask_assistant.process_completed_one": "Vorgang abgeschlossen (1 Schritt)",
+  "ask_assistant.step_search_docs": "Dokumentation durchsuchen",
+  "ask_assistant.step_search_endpoints": "Endpunkte durchsuchen",
+  "ask_assistant.step_read_endpoints": "Endpunktdetails lesen",
+  "ask_assistant.step_read_document": "Dokument lesen",
+  "ask_assistant.step_create_response": "Antwort erstellen",
+  "ask_assistant.step_search": "Suchen",
+  "ask_assistant.sources": "Quellen"
+};
+
+// src/messages/ro.json
+var ro_default = {
+  "feedback_section.question": "\u021Ai-a fost util?",
+  "feedback_section.response": "Mul\u021Bumim pentru feedback!",
+  "feedback_section.positive": "Da",
+  "feedback_section.negative": "Nu",
+  "feedback_section.edit": "Sugereaz\u0103 modific\u0103ri (GitHub)",
+  "feedback_section.followup_placeholder": "Spune-ne mai multe (op\u021Bional)",
+  "feedback_section.followup_email_placeholder": "Las\u0103-\u021Bi adresa de e-mail dac\u0103 vrei un r\u0103spuns (op\u021Bional)",
+  "feedback_section.followup_send": "Trimite",
+  "feedback_section.followup_skip": "Omite",
+  "feedback_section.followup_success": "Mul\u021Bumim pentru feedbackul detaliat!",
+  "feedback_section.followup_error": "Nu am putut trimite feedbackul. \xCEncearc\u0103 din nou.",
+  "feedback_modal.button": "Trimite feedback",
+  "feedback_modal.title": "Trimite feedback",
+  "feedback_modal.description": "Trimite-ne sugestii, probleme \xEEnt\xE2lnite sau idei pentru \xEEmbun\u0103t\u0103\u021Birea documenta\u021Biei noastre.",
+  "feedback_modal.success": "Mul\u021Bumim! Am primit feedbackul t\u0103u.",
+  "feedback_modal.error": "Ne pare r\u0103u, nu am putut trimite feedbackul. \xCEncearc\u0103 din nou mai t\xE2rziu.",
+  "feedback_modal.article": "Articol",
+  "feedback_modal.message": "Mesaj",
+  "feedback_modal.type": "Tipul feedbackului",
+  "feedback_modal.name": "Nume",
+  "feedback_modal.email": "E-mail",
+  "feedback_modal.cancel": "Anuleaz\u0103",
+  "feedback_modal.submit": "Trimite",
+  "feedback_modal.submitting": "Se trimite...",
+  "feedback_modal.close": "\xCEnchide fereastra",
+  "feedback_modal.done": "Gata",
+  "feedback_modal.message_placeholder": "Descrie sugestia, \xEEntrebarea sau problema ta...",
+  "feedback_modal.name_placeholder": "Numele t\u0103u",
+  "feedback_modal.email_placeholder": "nume@exemplu.ro",
+  "feedback_modal.type.incorrect": "Informa\u021Bii incorecte",
+  "feedback_modal.type.page_not_found": "Pagina nu a fost g\u0103sit\u0103",
+  "feedback_modal.type.content_improvement": "\xCEmbun\u0103t\u0103\u021Birea con\u021Binutului",
+  "feedback_modal.type.new_documentation": "Documenta\u021Bie nou\u0103",
+  "feedback_modal.type.other": "Alt feedback despre documenta\u021Bie",
+  "search_input.empty": "Nu s-au g\u0103sit rezultate. \xCEncearc\u0103 al\u021Bi termeni de c\u0103utare.",
+  "search_input.placeholder": "Caut\u0103",
+  "search_input.copy_link": "Copiaz\u0103 linkul",
+  "search_input.copied": "Copiat",
+  "heading_link.copy": "Copiaz\u0103 linkul",
+  "heading_link.copied": "Copiat",
+  "search_input.open_new_tab": "Deschide \xEEntr-o fil\u0103 nou\u0103",
+  "search_input.clear": "\u0218terge c\u0103utarea",
+  "search_input.navigate": "Navigheaz\u0103",
+  "search_input.open": "Deschide",
+  "search_input.close": "\xCEnchide",
+  "search_input.open_search": "Caut\u0103",
+  "search_results.showing": "Se afi\u0219eaz\u0103",
+  "search_results.results_for": "rezultate pentru",
+  "search_results.in": "\xEEn",
+  "search_results.all_lowercase": "toate rezultatele",
+  "sidebar_search.placeholder": "Filtreaz\u0103 dup\u0103 titlul articolului",
+  "sidebar_search.empty": "Nu s-au g\u0103sit rezultate",
+  "search_input.see_all": "Vezi toate rezultatele",
+  "search_results.summary": 'Se afi\u0219eaz\u0103 {count} rezultate pentru "{keyword}" \xEEn {section}',
+  "search_results.all": "Toate rezultatele",
+  "search_card.in": "\xCEn",
+  "image.error_loading": "A ap\u0103rut o eroare la \xEEnc\u0103rcarea imaginii",
+  api_reference_sidebar_filter_clear: "\u0218terge tot",
+  api_reference_sidebar_filter: "Filtreaz\u0103 dup\u0103",
+  "cookie_bar.title": "Folosim cookie-uri",
+  "cookie_bar.description": "Acest site folose\u0219te cookie-uri pentru a \xEEmbun\u0103t\u0103\u021Bi navigarea, a analiza utilizarea \u0219i a sprijini activit\u0103\u021Bile noastre de marketing.",
+  "cookie_bar.accept": "Sunt de acord",
+  "cookie_bar.decline": "Refuz",
+  "landing_page_subscription.title": "Fii la curent cu documenta\u021Bia VTEX",
+  "landing_page_subscription.description": "Aboneaz\u0103-te la newsletterul nostru lunar ca s\u0103 prime\u0219ti informa\u021Bii despre cele mai recente anun\u021Buri, note de versiune \u0219i articole nou publicate.",
+  "landing_page_newsletter.Button": "Aboneaz\u0103-te",
+  "subscription_list.api_key_error": "Cheia API pentru newsletter nu este definit\u0103",
+  "subscription_list.invalid_email": "Adres\u0103 de e-mail invalid\u0103. \xCEncearc\u0103 alta.",
+  "subscription_list.success": "Te-ai abonat cu succes!",
+  "subscription_list.error": "Ne pare r\u0103u, nu te-am putut abona. \xCEncearc\u0103 din nou mai t\xE2rziu.",
+  "subscription_list.privacy_notice": "Prin abonarea la newsletterul nostru, e\u0219ti de acord cu",
+  "subscription_list.privacy_policy_link": "Politica de confiden\u021Bialitate",
+  "on_this_page.title": "Pe aceast\u0103 pagin\u0103",
+  "contributors.title": "Contribuitori",
+  "contributors.toggle_less": "Afi\u0219eaz\u0103 mai pu\u021Bin",
+  "contributors.toggle_more": "+ {count} contribuitori",
+  "contributors.photo_alt": "Fotografia contribuitorului {name}",
+  "footer.github": "GitHub",
+  "footer.developer_portal": "Developer Portal",
+  "footer.help_center": "Help Center",
+  "footer.community": "Comunitate",
+  "footer.feedback": "Feedback",
+  "header.docs": "Meniu",
+  "header.feedback": "Feedback",
+  "header.admin_tools": "Instrumente de administrare",
+  "header.home_aria": "\xCEnapoi la pagina principal\u0103",
+  "documentation_reading_time.text": "{minutes} min de citit",
+  "date_text.created": "Publicat pe",
+  "date_text.updated": "Ultima actualizare pe",
+  "date_text.last_update": "Ultima actualizare:",
+  "article_pagination.previous": "Anterior",
+  "article_pagination.next": "Urm\u0103tor",
+  "see_also_section.title": "Vezi \u0219i",
+  "article_indexing.see_more": "Vezi mai multe",
+  "insert_account_name.placeholder": "Numele contului",
+  "insert_account_name.button": "Mergi la documenta\u021Bie",
+  "insert_account_name.tooltip": "Vezi pagina de documenta\u021Bie \xEEn VTEX Admin",
+  "insert_account_name.error": "Numele contului este obligatoriu",
+  "ask_ai.copy": "Copiaz\u0103 markdown",
+  "ask_ai.view": "Vezi markdown",
+  "ask_ai.copied": "Copiat",
+  "ask_assistant.button": "Asistent",
+  "ask_assistant.title": "Asistent",
+  "ask_assistant.hero_title": "Cu ce te pot ajuta?",
+  "ask_assistant.hero_subtitle": "Prime\u0219te r\u0103spunsuri din documenta\u021Bia VTEX.",
+  "ask_assistant.placeholder": "Pune o \xEEntrebare...",
+  "ask_assistant.examples": "Exemple:",
+  "ask_assistant.send": "Trimite",
+  "ask_assistant.close": "\xCEnchide",
+  "ask_assistant.clear": "Chat nou",
+  "ask_assistant.history": "Istoric",
+  "ask_assistant.history_clear": "\u0219terge",
+  "ask_assistant.expand": "Extinde",
+  "ask_assistant.collapse": "Restr\xE2nge",
+  "ask_assistant.copy": "Copiaz\u0103",
+  "ask_assistant.copied": "Copiat",
+  "ask_assistant.regenerate": "Regenereaz\u0103",
+  "ask_assistant.helpful": "Util",
+  "ask_assistant.not_helpful": "Nu este util",
+  "ask_assistant.error": "Nu am putut contacta asistentul. \xCEncearc\u0103 din nou.",
+  "ask_assistant.searching": "Se caut\u0103...",
+  "ask_assistant.searching_docs": "Se caut\u0103 \xEEn documenta\u021Bie",
+  "ask_assistant.searching_endpoints": "Se caut\u0103 endpointuri",
+  "ask_assistant.reading_endpoints": "Se citesc detaliile endpointului",
+  "ask_assistant.reading_document": "Se cite\u0219te documentul",
+  "ask_assistant.read_file": "1 fi\u0219ier citit",
+  "ask_assistant.read_files": "{count} fi\u0219iere citite",
+  "ask_assistant.found_endpoint": "1 endpoint g\u0103sit",
+  "ask_assistant.found_endpoints": "{count} endpointuri g\u0103site",
+  "ask_assistant.tool": "Instrument",
+  "ask_assistant.process_running": "Se proceseaz\u0103...",
+  "ask_assistant.process_completed": "Proces finalizat ({count} pa\u0219i)",
+  "ask_assistant.process_completed_one": "Proces finalizat (1 pas)",
+  "ask_assistant.step_search_docs": "Caut\u0103 \xEEn documenta\u021Bie",
+  "ask_assistant.step_search_endpoints": "Caut\u0103 endpointuri",
+  "ask_assistant.step_read_endpoints": "Cite\u0219te detaliile endpointului",
+  "ask_assistant.step_read_document": "Cite\u0219te documentul",
+  "ask_assistant.step_create_response": "Creeaz\u0103 r\u0103spunsul",
+  "ask_assistant.step_search": "Caut\u0103",
+  "ask_assistant.sources": "Surse"
+};
+
 // src/utils/get-message.ts
 var getMessages = () => {
   const messages3 = {
     en: en_default,
     es: es_default,
-    pt: pt_default
+    pt: pt_default,
+    de: de_default,
+    ro: ro_default
   };
   return messages3;
 };
@@ -9458,358 +9748,6 @@ var styles_default13 = {
   previewMode
 };
 
-// src/components/sidebar-section-filter/index.tsx
-import { Box as Box13, Flex as Flex8, Text as Text7 } from "@vtex/brand-ui";
-
-// src/components/method-category/index.tsx
-import { Flex as Flex7, Text as Text6 } from "@vtex/brand-ui";
-
-// src/components/method-category/styles.ts
-var container6 = {
-  border: "1px solid #DDDDDD",
-  borderRadius: "6px",
-  boxSizing: "border-box",
-  width: "24px",
-  minWidth: "24px",
-  height: "24px",
-  minHeight: "24px",
-  flexShrink: 0,
-  alignItems: "center",
-  justifyContent: "center",
-  px: 0
-};
-var text = {
-  fontWeight: "600",
-  fontSize: "11px",
-  lineHeight: "14px",
-  letterSpacing: "0.02em",
-  whiteSpace: "nowrap"
-};
-var filled = {
-  border: "none",
-  borderRadius: "4px",
-  width: "48px",
-  minWidth: "48px",
-  maxWidth: "48px",
-  height: "20px",
-  minHeight: "20px",
-  px: "3px"
-};
-var closeIcon = {
-  minWidth: "12px",
-  minHeight: "12px",
-  height: "12px",
-  width: "12px",
-  ml: "4px"
-};
-var styles_default14 = {
-  container: container6,
-  filled,
-  text,
-  closeIcon
-};
-
-// src/components/method-category/functions.ts
-var methodsColors = {
-  POST: {
-    border: "1px solid #7CBBEA",
-    color: "#2978B5",
-    background: "#DEECF7"
-  },
-  GET: {
-    border: "1px solid #83D187",
-    color: "#38853C",
-    background: "#DFF1E0"
-  },
-  PUT: {
-    border: "1px solid #F5AE70",
-    color: "#D56A00",
-    background: "#FFEBD7"
-  },
-  DELETE: {
-    border: "1px solid #F49494",
-    color: "#CC3D3D",
-    background: "#F8E3E3"
-  },
-  PATCH: {
-    border: "1px solid #afa871",
-    color: "#6C6314",
-    background: "#e9e7da"
-  }
-};
-var categoryStyle = (method, active, origin, sx) => {
-  const categoryColors = methodsColors[method] || {
-    border: "1px solid #F49494",
-    color: "#CC3D3D",
-    background: "#F8E3E3"
-  };
-  const isFilled = active || origin !== "filter";
-  const categoryStyle2 = isFilled ? {
-    ...styles_default14.container,
-    ...categoryColors,
-    ...origin !== "filter" ? styles_default14.filled : {},
-    ...sx,
-    ":hover": {
-      ".filter-close-button": {
-        rect: {
-          fill: categoryColors.color
-        },
-        path: {
-          stroke: "#DEECF7"
-        }
-      }
-    }
-  } : {
-    ...styles_default14.container,
-    color: categoryColors.color,
-    ...sx
-  };
-  return categoryStyle2;
-};
-var categoryText = (method) => method.toUpperCase();
-var closeCategoryStyle = (method) => {
-  const categoryColors = methodsColors[method];
-  const categoryStyle2 = {
-    ...styles_default14.closeIcon,
-    rect: {
-      fill: "transparent"
-    },
-    path: {
-      stroke: categoryColors.color
-    }
-  };
-  return categoryStyle2;
-};
-
-// src/components/icons/close-filter-icon.tsx
-import { Icon as Icon5 } from "@vtex/brand-ui";
-import { jsx as jsx19, jsxs as jsxs14 } from "react/jsx-runtime";
-var CloseFilterIcon = (props) => /* @__PURE__ */ jsxs14(
-  Icon5,
-  {
-    ...props,
-    width: "12",
-    height: "12",
-    viewBox: "0 0 12 12",
-    fill: "none",
-    xmlns: "http://www.w3.org/2000/svg",
-    children: [
-      /* @__PURE__ */ jsx19("rect", { width: "12", height: "12", rx: "2", fill: "#2978B5" }),
-      /* @__PURE__ */ jsx19(
-        "path",
-        {
-          d: "M3 3L9 9",
-          stroke: "#DEECF7",
-          strokeWidth: "1.5",
-          strokeLinecap: "round",
-          strokeLinejoin: "round"
-        }
-      ),
-      /* @__PURE__ */ jsx19(
-        "path",
-        {
-          d: "M9 3L3 9",
-          stroke: "#DEECF7",
-          strokeWidth: "1.5",
-          strokeLinecap: "round",
-          strokeLinejoin: "round"
-        }
-      )
-    ]
-  }
-);
-var close_filter_icon_default = CloseFilterIcon;
-
-// src/components/method-category/index.tsx
-import { jsx as jsx20, jsxs as jsxs15 } from "react/jsx-runtime";
-var MethodCategory = ({
-  method,
-  active,
-  origin,
-  sx
-}) => {
-  return /* @__PURE__ */ jsxs15(
-    Flex7,
-    {
-      className: "method-category",
-      sx: categoryStyle(method, active, origin, sx),
-      children: [
-        /* @__PURE__ */ jsx20(Text6, { sx: styles_default14.text, children: categoryText(method) }),
-        origin === "filter" && active && /* @__PURE__ */ jsx20(
-          close_filter_icon_default,
-          {
-            className: "filter-close-button",
-            sx: closeCategoryStyle(method)
-          }
-        )
-      ]
-    }
-  );
-};
-var method_category_default = MethodCategory;
-
-// src/components/sidebar-section-filter/index.tsx
-import { useState as useState10 } from "react";
-
-// src/components/sidebar-section-filter/styles.ts
-var container7 = {
-  px: "16px",
-  pt: "8px",
-  pb: "16px",
-  mb: "16px",
-  borderBottom: "1px solid #E7E9EE"
-};
-var containerHamburger = {
-  px: 0,
-  pt: 0,
-  pb: "16px",
-  mb: 0,
-  borderBottom: "1px solid #E7E9EE"
-};
-var text2 = {
-  mb: "10px"
-};
-var textHamburger = {
-  mt: 0,
-  mb: "10px",
-  fontSize: "12px",
-  lineHeight: "16px",
-  letterSpacing: "0.02em",
-  color: "#4A596B"
-};
-var methodsRow = {
-  flexWrap: "wrap",
-  alignItems: "center",
-  gap: "8px"
-};
-var methodsRowHamburger = methodsRow;
-var methodButton = {
-  flexShrink: 0
-};
-var categoryHamburger = {
-  mr: 0,
-  px: "10px",
-  height: "24px",
-  minHeight: "24px",
-  width: "auto",
-  minWidth: "max-content",
-  flexShrink: 0,
-  cursor: "pointer",
-  borderRadius: "16px",
-  ":hover": {
-    border: "1px solid #D8D8E3"
-  }
-};
-var clear = {
-  display: "flex",
-  alignItems: "center",
-  color: "muted.0",
-  fontSize: "12px",
-  lineHeight: "16px",
-  whiteSpace: "nowrap",
-  flexShrink: 0,
-  cursor: "pointer",
-  ":hover": {
-    color: "#000711"
-  }
-};
-var styles_default15 = {
-  container: container7,
-  containerHamburger,
-  text: text2,
-  textHamburger,
-  methodsRow,
-  methodsRowHamburger,
-  methodButton,
-  categoryHamburger,
-  clear
-};
-
-// src/components/sidebar-section-filter/index.tsx
-import { jsx as jsx21, jsxs as jsxs16 } from "react/jsx-runtime";
-var SectionFilter = ({
-  methodFilterList,
-  setMethodFilter,
-  isHamburgerMenu = false
-}) => {
-  const [activeFilters, setActiveFilters] = useState10([]);
-  const locale = useLocale();
-  const setFilter = (methodFilterChanged) => {
-    if (methodFilterChanged) {
-      const index = activeFilters.indexOf(methodFilterChanged);
-      index === -1 ? setActiveFilters([...activeFilters, methodFilterChanged]) : setActiveFilters(
-        activeFilters.filter((filter) => filter !== methodFilterChanged)
-      );
-      setMethodFilter(
-        methodFilterList.map((methodFilter) => {
-          if (methodFilter.name === methodFilterChanged)
-            methodFilter.active = !methodFilter.active;
-          return methodFilter;
-        })
-      );
-    } else {
-      setActiveFilters([]);
-      setMethodFilter(
-        methodFilterList.map((methodFilter) => {
-          methodFilter.active = false;
-          return methodFilter;
-        })
-      );
-    }
-  };
-  const MethodButton = ({ methodFilter }) => {
-    return /* @__PURE__ */ jsx21(
-      Box13,
-      {
-        sx: styles_default15.methodButton,
-        onClick: () => setFilter(methodFilter.name),
-        children: /* @__PURE__ */ jsx21(
-          method_category_default,
-          {
-            sx: styles_default15.categoryHamburger,
-            active: methodFilter.active,
-            method: methodFilter.name,
-            origin: "filter"
-          }
-        )
-      },
-      `filter-category-${methodFilter.name}`
-    );
-  };
-  return /* @__PURE__ */ jsxs16(Box13, { sx: isHamburgerMenu ? styles_default15.containerHamburger : styles_default15.container, children: [
-    /* @__PURE__ */ jsx21(Text7, { sx: isHamburgerMenu ? styles_default15.textHamburger : styles_default15.text, children: messages[locale]["api_reference_sidebar_filter"] }),
-    /* @__PURE__ */ jsxs16(
-      Flex8,
-      {
-        sx: isHamburgerMenu ? styles_default15.methodsRowHamburger : styles_default15.methodsRow,
-        children: [
-          methodFilterList.map((methodFilter) => /* @__PURE__ */ jsx21(
-            MethodButton,
-            {
-              methodFilter
-            },
-            `filter-category-${methodFilter.name}`
-          )),
-          activeFilters.length > 1 && /* @__PURE__ */ jsx21(Text7, { onClick: () => setFilter(null), sx: styles_default15.clear, children: messages[locale]["api_reference_sidebar_filter_clear"] })
-        ]
-      }
-    )
-  ] });
-};
-var sidebar_section_filter_default = SectionFilter;
-
-// src/components/sidebar-elements/index.tsx
-import { useRouter as useRouter3 } from "next/router.js";
-import { Fragment as Fragment5, memo as memo3, useContext as useContext2 } from "react";
-import {
-  Box as Box14,
-  Flex as Flex9,
-  Link as Link5,
-  Button as Button2,
-  IconCaret as IconCaret4,
-  IconExternalLink
-} from "@vtex/brand-ui";
-
 // src/components/sidebar-elements/styles.ts
 var elementContainer = {
   maxWidth: "100%",
@@ -9970,7 +9908,7 @@ var sectionLabelText = {
   whiteSpace: "normal",
   overflowWrap: "break-word"
 };
-var styles_default16 = {
+var styles_default14 = {
   elementContainer,
   elementContainerHamburger,
   elementText,
@@ -9996,19 +9934,19 @@ var styles_default16 = {
 };
 
 // src/components/sidebar-elements/functions.tsx
-import { Fragment as Fragment4, jsx as jsx22 } from "react/jsx-runtime";
+import { Fragment as Fragment4, jsx as jsx19 } from "react/jsx-runtime";
 function HighlightedText({
   text: text4,
   query
 }) {
   const trimmed = query?.trim();
   if (!trimmed)
-    return /* @__PURE__ */ jsx22(Fragment4, { children: text4 });
+    return /* @__PURE__ */ jsx19(Fragment4, { children: text4 });
   const escaped = trimmed.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   const parts = text4.split(new RegExp(`(${escaped})`, "ig"));
   const normalized = trimmed.toLowerCase();
-  return /* @__PURE__ */ jsx22(Fragment4, { children: parts.map(
-    (part, index) => part.toLowerCase() === normalized ? /* @__PURE__ */ jsx22("strong", { style: { fontWeight: 700 }, children: part }, index) : part
+  return /* @__PURE__ */ jsx19(Fragment4, { children: parts.map(
+    (part, index) => part.toLowerCase() === normalized ? /* @__PURE__ */ jsx19("strong", { style: { fontWeight: 700 }, children: part }, index) : part
   ) });
 }
 var isInActivePath = (node, activeSlug, locale) => {
@@ -10021,6 +9959,23 @@ var isInActivePath = (node, activeSlug, locale) => {
   if (item2 === activeSlug || slug === activeSlug)
     return true;
   return children.some((child) => isInActivePath(child, activeSlug, locale));
+};
+var getLocalizedName = (name2, locale) => {
+  if (!name2)
+    return "";
+  if (typeof name2 === "string")
+    return name2;
+  return name2[locale] ?? name2.en ?? "";
+};
+var isVisibleInLocale = (node, locale) => {
+  if (node.type === "divider") {
+    const children = node.children || [];
+    return children.length === 0 || children.some((child) => isVisibleInLocale(child, locale));
+  }
+  const { slug } = node;
+  if (!slug || typeof slug !== "object")
+    return true;
+  return slug[locale] != null;
 };
 var styleByLevelNormal = (isHamburgerMenu = false) => {
   const normal = {
@@ -10051,19 +10006,369 @@ var textStyle = (active, isHamburgerMenu = false, isExpandable = false) => {
   } : {};
   if (active) {
     const textStyleActive = {
-      ...styles_default16.elementActive,
+      ...styles_default14.elementActive,
       ...hamburgerText
     };
     return textStyleActive;
   }
   const textStyle2 = {
-    ...styles_default16.elementText,
+    ...styles_default14.elementText,
     ...hamburgerText
   };
   return textStyle2;
 };
 
+// src/components/sidebar-section-filter/index.tsx
+import { Box as Box13, Flex as Flex8, Text as Text7 } from "@vtex/brand-ui";
+
+// src/components/method-category/index.tsx
+import { Flex as Flex7, Text as Text6 } from "@vtex/brand-ui";
+
+// src/components/method-category/styles.ts
+var container6 = {
+  border: "1px solid #DDDDDD",
+  borderRadius: "6px",
+  boxSizing: "border-box",
+  width: "24px",
+  minWidth: "24px",
+  height: "24px",
+  minHeight: "24px",
+  flexShrink: 0,
+  alignItems: "center",
+  justifyContent: "center",
+  px: 0
+};
+var text = {
+  fontWeight: "600",
+  fontSize: "11px",
+  lineHeight: "14px",
+  letterSpacing: "0.02em",
+  whiteSpace: "nowrap"
+};
+var filled = {
+  border: "none",
+  borderRadius: "4px",
+  width: "48px",
+  minWidth: "48px",
+  maxWidth: "48px",
+  height: "20px",
+  minHeight: "20px",
+  px: "3px"
+};
+var closeIcon = {
+  minWidth: "12px",
+  minHeight: "12px",
+  height: "12px",
+  width: "12px",
+  ml: "4px"
+};
+var styles_default15 = {
+  container: container6,
+  filled,
+  text,
+  closeIcon
+};
+
+// src/components/method-category/functions.ts
+var methodsColors = {
+  POST: {
+    border: "1px solid #7CBBEA",
+    color: "#2978B5",
+    background: "#DEECF7"
+  },
+  GET: {
+    border: "1px solid #83D187",
+    color: "#38853C",
+    background: "#DFF1E0"
+  },
+  PUT: {
+    border: "1px solid #F5AE70",
+    color: "#D56A00",
+    background: "#FFEBD7"
+  },
+  DELETE: {
+    border: "1px solid #F49494",
+    color: "#CC3D3D",
+    background: "#F8E3E3"
+  },
+  PATCH: {
+    border: "1px solid #afa871",
+    color: "#6C6314",
+    background: "#e9e7da"
+  }
+};
+var categoryStyle = (method, active, origin, sx) => {
+  const categoryColors = methodsColors[method] || {
+    border: "1px solid #F49494",
+    color: "#CC3D3D",
+    background: "#F8E3E3"
+  };
+  const isFilled = active || origin !== "filter";
+  const categoryStyle2 = isFilled ? {
+    ...styles_default15.container,
+    ...categoryColors,
+    ...origin !== "filter" ? styles_default15.filled : {},
+    ...sx,
+    ":hover": {
+      ".filter-close-button": {
+        rect: {
+          fill: categoryColors.color
+        },
+        path: {
+          stroke: "#DEECF7"
+        }
+      }
+    }
+  } : {
+    ...styles_default15.container,
+    color: categoryColors.color,
+    ...sx
+  };
+  return categoryStyle2;
+};
+var categoryText = (method) => method.toUpperCase();
+var closeCategoryStyle = (method) => {
+  const categoryColors = methodsColors[method];
+  const categoryStyle2 = {
+    ...styles_default15.closeIcon,
+    rect: {
+      fill: "transparent"
+    },
+    path: {
+      stroke: categoryColors.color
+    }
+  };
+  return categoryStyle2;
+};
+
+// src/components/icons/close-filter-icon.tsx
+import { Icon as Icon5 } from "@vtex/brand-ui";
+import { jsx as jsx20, jsxs as jsxs14 } from "react/jsx-runtime";
+var CloseFilterIcon = (props) => /* @__PURE__ */ jsxs14(
+  Icon5,
+  {
+    ...props,
+    width: "12",
+    height: "12",
+    viewBox: "0 0 12 12",
+    fill: "none",
+    xmlns: "http://www.w3.org/2000/svg",
+    children: [
+      /* @__PURE__ */ jsx20("rect", { width: "12", height: "12", rx: "2", fill: "#2978B5" }),
+      /* @__PURE__ */ jsx20(
+        "path",
+        {
+          d: "M3 3L9 9",
+          stroke: "#DEECF7",
+          strokeWidth: "1.5",
+          strokeLinecap: "round",
+          strokeLinejoin: "round"
+        }
+      ),
+      /* @__PURE__ */ jsx20(
+        "path",
+        {
+          d: "M9 3L3 9",
+          stroke: "#DEECF7",
+          strokeWidth: "1.5",
+          strokeLinecap: "round",
+          strokeLinejoin: "round"
+        }
+      )
+    ]
+  }
+);
+var close_filter_icon_default = CloseFilterIcon;
+
+// src/components/method-category/index.tsx
+import { jsx as jsx21, jsxs as jsxs15 } from "react/jsx-runtime";
+var MethodCategory = ({
+  method,
+  active,
+  origin,
+  sx
+}) => {
+  return /* @__PURE__ */ jsxs15(
+    Flex7,
+    {
+      className: "method-category",
+      sx: categoryStyle(method, active, origin, sx),
+      children: [
+        /* @__PURE__ */ jsx21(Text6, { sx: styles_default15.text, children: categoryText(method) }),
+        origin === "filter" && active && /* @__PURE__ */ jsx21(
+          close_filter_icon_default,
+          {
+            className: "filter-close-button",
+            sx: closeCategoryStyle(method)
+          }
+        )
+      ]
+    }
+  );
+};
+var method_category_default = MethodCategory;
+
+// src/components/sidebar-section-filter/index.tsx
+import { useState as useState10 } from "react";
+
+// src/components/sidebar-section-filter/styles.ts
+var container7 = {
+  px: "16px",
+  pt: "8px",
+  pb: "16px",
+  mb: "16px",
+  borderBottom: "1px solid #E7E9EE"
+};
+var containerHamburger = {
+  px: 0,
+  pt: 0,
+  pb: "16px",
+  mb: 0,
+  borderBottom: "1px solid #E7E9EE"
+};
+var text2 = {
+  mb: "10px"
+};
+var textHamburger = {
+  mt: 0,
+  mb: "10px",
+  fontSize: "12px",
+  lineHeight: "16px",
+  letterSpacing: "0.02em",
+  color: "#4A596B"
+};
+var methodsRow = {
+  flexWrap: "wrap",
+  alignItems: "center",
+  gap: "8px"
+};
+var methodsRowHamburger = methodsRow;
+var methodButton = {
+  flexShrink: 0
+};
+var categoryHamburger = {
+  mr: 0,
+  px: "10px",
+  height: "24px",
+  minHeight: "24px",
+  width: "auto",
+  minWidth: "max-content",
+  flexShrink: 0,
+  cursor: "pointer",
+  borderRadius: "16px",
+  ":hover": {
+    border: "1px solid #D8D8E3"
+  }
+};
+var clear = {
+  display: "flex",
+  alignItems: "center",
+  color: "muted.0",
+  fontSize: "12px",
+  lineHeight: "16px",
+  whiteSpace: "nowrap",
+  flexShrink: 0,
+  cursor: "pointer",
+  ":hover": {
+    color: "#000711"
+  }
+};
+var styles_default16 = {
+  container: container7,
+  containerHamburger,
+  text: text2,
+  textHamburger,
+  methodsRow,
+  methodsRowHamburger,
+  methodButton,
+  categoryHamburger,
+  clear
+};
+
+// src/components/sidebar-section-filter/index.tsx
+import { jsx as jsx22, jsxs as jsxs16 } from "react/jsx-runtime";
+var SectionFilter = ({
+  methodFilterList,
+  setMethodFilter,
+  isHamburgerMenu = false
+}) => {
+  const [activeFilters, setActiveFilters] = useState10([]);
+  const locale = useLocale();
+  const setFilter = (methodFilterChanged) => {
+    if (methodFilterChanged) {
+      const index = activeFilters.indexOf(methodFilterChanged);
+      index === -1 ? setActiveFilters([...activeFilters, methodFilterChanged]) : setActiveFilters(
+        activeFilters.filter((filter) => filter !== methodFilterChanged)
+      );
+      setMethodFilter(
+        methodFilterList.map((methodFilter) => {
+          if (methodFilter.name === methodFilterChanged)
+            methodFilter.active = !methodFilter.active;
+          return methodFilter;
+        })
+      );
+    } else {
+      setActiveFilters([]);
+      setMethodFilter(
+        methodFilterList.map((methodFilter) => {
+          methodFilter.active = false;
+          return methodFilter;
+        })
+      );
+    }
+  };
+  const MethodButton = ({ methodFilter }) => {
+    return /* @__PURE__ */ jsx22(
+      Box13,
+      {
+        sx: styles_default16.methodButton,
+        onClick: () => setFilter(methodFilter.name),
+        children: /* @__PURE__ */ jsx22(
+          method_category_default,
+          {
+            sx: styles_default16.categoryHamburger,
+            active: methodFilter.active,
+            method: methodFilter.name,
+            origin: "filter"
+          }
+        )
+      },
+      `filter-category-${methodFilter.name}`
+    );
+  };
+  return /* @__PURE__ */ jsxs16(Box13, { sx: isHamburgerMenu ? styles_default16.containerHamburger : styles_default16.container, children: [
+    /* @__PURE__ */ jsx22(Text7, { sx: isHamburgerMenu ? styles_default16.textHamburger : styles_default16.text, children: messages[locale]["api_reference_sidebar_filter"] }),
+    /* @__PURE__ */ jsxs16(
+      Flex8,
+      {
+        sx: isHamburgerMenu ? styles_default16.methodsRowHamburger : styles_default16.methodsRow,
+        children: [
+          methodFilterList.map((methodFilter) => /* @__PURE__ */ jsx22(
+            MethodButton,
+            {
+              methodFilter
+            },
+            `filter-category-${methodFilter.name}`
+          )),
+          activeFilters.length > 1 && /* @__PURE__ */ jsx22(Text7, { onClick: () => setFilter(null), sx: styles_default16.clear, children: messages[locale]["api_reference_sidebar_filter_clear"] })
+        ]
+      }
+    )
+  ] });
+};
+var sidebar_section_filter_default = SectionFilter;
+
 // src/components/sidebar-elements/index.tsx
+import { useRouter as useRouter3 } from "next/router.js";
+import { Fragment as Fragment5, memo as memo3, useContext as useContext2 } from "react";
+import {
+  Box as Box14,
+  Flex as Flex9,
+  Link as Link5,
+  Button as Button2,
+  IconCaret as IconCaret4,
+  IconExternalLink
+} from "@vtex/brand-ui";
 import { jsx as jsx23, jsxs as jsxs17 } from "react/jsx-runtime";
 var SidebarElements = ({
   slugPrefix,
@@ -10105,7 +10410,7 @@ var SidebarElements = ({
   };
   const handleClick = (e, pathSuffix, slug) => navigateTo(e, getPath(slugPrefix || "", pathSuffix, slug));
   const ElementDivider = ({ name: name2 }) => {
-    const localizedName2 = typeof name2 === "string" ? name2 : name2[locale];
+    const localizedName2 = getLocalizedName(name2, locale);
     return /* @__PURE__ */ jsx23(
       Box14,
       {
@@ -10113,16 +10418,16 @@ var SidebarElements = ({
         role: "separator",
         "aria-label": localizedName2,
         "data-sidebar-divider": "true",
-        sx: isHamburgerMenu ? styles_default16.sectionLabelHamburger : styles_default16.sectionLabel,
+        sx: isHamburgerMenu ? styles_default14.sectionLabelHamburger : styles_default14.sectionLabel,
         children: /* @__PURE__ */ jsxs17(Flex9, { sx: styleByLevelNormal(isHamburgerMenu), children: [
           /* @__PURE__ */ jsx23(
             Box14,
             {
-              sx: isHamburgerMenu ? styles_default16.arrowIconSpacerHamburger : styles_default16.arrowIconSpacer,
+              sx: isHamburgerMenu ? styles_default14.arrowIconSpacerHamburger : styles_default14.arrowIconSpacer,
               "aria-hidden": "true"
             }
           ),
-          /* @__PURE__ */ jsx23(Box14, { as: "span", sx: styles_default16.sectionLabelText, children: localizedName2 })
+          /* @__PURE__ */ jsx23(Box14, { as: "span", sx: styles_default14.sectionLabelText, children: localizedName2 })
         ] })
       }
     );
@@ -10135,7 +10440,7 @@ var SidebarElements = ({
     children,
     defaultOpen
   }) => {
-    const localizedName2 = typeof name2 === "string" ? name2 : name2[locale];
+    const localizedName2 = getLocalizedName(name2, locale);
     const localizedSlug = typeof slug === "string" ? slug : slug?.[locale] || "";
     const isExpandable = (children || []).length > 0;
     const isOpen = isElementOpen(localizedSlug, defaultOpen);
@@ -10159,7 +10464,7 @@ var SidebarElements = ({
       Box14,
       {
         "data-sidebar-active": isActive ? "true" : void 0,
-        sx: isHamburgerMenu ? styles_default16.elementContainerHamburger : styles_default16.elementContainer,
+        sx: isHamburgerMenu ? styles_default14.elementContainerHamburger : styles_default14.elementContainer,
         children: /* @__PURE__ */ jsxs17(Flex9, { sx: styleByLevelNormal(isHamburgerMenu), children: [
           isExpandable ? /* @__PURE__ */ jsx23(
             Button2,
@@ -10167,14 +10472,14 @@ var SidebarElements = ({
               "aria-label": isOpen ? "Collapse category" : "Expand category",
               size: "regular",
               variant: "tertiary",
-              sx: isHamburgerMenu ? isArrowActive ? styles_default16.arrowIconActiveHamburger : styles_default16.arrowIconHamburger : isArrowActive ? styles_default16.arrowIconActive : styles_default16.arrowIcon,
+              sx: isHamburgerMenu ? isArrowActive ? styles_default14.arrowIconActiveHamburger : styles_default14.arrowIconHamburger : isArrowActive ? styles_default14.arrowIconActive : styles_default14.arrowIcon,
               icon: () => /* @__PURE__ */ jsx23(IconCaret4, { direction: isOpen ? "down" : "right", size: 16 }),
               onClick: () => toggleSidebarElementStatus(localizedSlug, isOpen)
             }
           ) : /* @__PURE__ */ jsx23(
             Box14,
             {
-              sx: isHamburgerMenu ? styles_default16.arrowIconSpacerHamburger : styles_default16.arrowIconSpacer,
+              sx: isHamburgerMenu ? styles_default14.arrowIconSpacerHamburger : styles_default14.arrowIconSpacer,
               "aria-hidden": "true"
             }
           ),
@@ -10212,7 +10517,7 @@ var SidebarElements = ({
                 method && /* @__PURE__ */ jsx23(
                   method_category_default,
                   {
-                    sx: styles_default16.methodBox,
+                    sx: styles_default14.methodBox,
                     active: isActive,
                     origin: "sidebar",
                     method
@@ -10243,7 +10548,7 @@ var SidebarElements = ({
                 method && /* @__PURE__ */ jsx23(
                   method_category_default,
                   {
-                    sx: styles_default16.methodBox,
+                    sx: styles_default14.methodBox,
                     active: isActive,
                     origin: "sidebar",
                     method
@@ -10263,7 +10568,7 @@ var SidebarElements = ({
     return isExpandable && isElementOpen(localizedSlug, defaultOpen) ? /* @__PURE__ */ jsx23(
       Box14,
       {
-        sx: subItemLevel === 0 ? isHamburgerMenu ? styles_default16.nestedGroupHamburgerFirst : styles_default16.nestedGroupFirst : isHamburgerMenu ? styles_default16.nestedGroupHamburger : styles_default16.nestedGroup,
+        sx: subItemLevel === 0 ? isHamburgerMenu ? styles_default14.nestedGroupHamburgerFirst : styles_default14.nestedGroupFirst : isHamburgerMenu ? styles_default14.nestedGroupHamburger : styles_default14.nestedGroup,
         children: /* @__PURE__ */ jsx23(
           SidebarElements,
           {
@@ -10280,10 +10585,11 @@ var SidebarElements = ({
     ) : null;
   };
   const usesDividers = insideDivider || !!items?.some((item2) => item2.type === "divider");
+  const visibleItems = items?.filter((item2) => isVisibleInLocale(item2, locale));
   const showCategoryRules = subItemLevel === 0 && !isHamburgerMenu && !usesDividers;
-  return /* @__PURE__ */ jsx23(Box14, { className: "sidebar-component", children: items?.map((item2, index) => {
+  return /* @__PURE__ */ jsx23(Box14, { className: "sidebar-component", children: visibleItems?.map((item2, index) => {
     if (item2.type === "divider") {
-      const dividerId = typeof item2.slug === "string" ? item2.slug : item2.slug?.[locale] ?? (typeof item2.name === "string" ? item2.name : item2.name[locale]);
+      const dividerId = typeof item2.slug === "string" ? item2.slug : item2.slug?.[locale] ?? getLocalizedName(item2.name, locale);
       const dividerChildren = item2.children || [];
       return /* @__PURE__ */ jsxs17(Fragment5, { children: [
         /* @__PURE__ */ jsx23(ElementDivider, { name: item2.name }),
@@ -10299,11 +10605,11 @@ var SidebarElements = ({
             insideDivider: true
           }
         ),
-        index < items.length - 1 && /* @__PURE__ */ jsx23(
+        index < visibleItems.length - 1 && /* @__PURE__ */ jsx23(
           Box14,
           {
             "aria-hidden": "true",
-            sx: isHamburgerMenu ? styles_default16.sectionRuleHamburger : styles_default16.sectionRule
+            sx: isHamburgerMenu ? styles_default14.sectionRuleHamburger : styles_default14.sectionRule
           }
         )
       ] }, `divider-${dividerId}-${index}`);
@@ -10313,7 +10619,7 @@ var SidebarElements = ({
     return /* @__PURE__ */ jsxs17(Fragment5, { children: [
       /* @__PURE__ */ jsx23(ElementRoot, { ...item2, slug }),
       /* @__PURE__ */ jsx23(Box14, { children: /* @__PURE__ */ jsx23(ElementChildren, { ...item2, slug }) }),
-      showCategoryRules ? /* @__PURE__ */ jsx23(Box14, { sx: styles_default16.sectionDivider, children: /* @__PURE__ */ jsx23("hr", {}) }) : null
+      showCategoryRules ? /* @__PURE__ */ jsx23(Box14, { sx: styles_default14.sectionDivider, children: /* @__PURE__ */ jsx23("hr", {}) }) : null
     ] }, String(key));
   }) });
 };
@@ -10438,7 +10744,7 @@ var arrow_left_icon_default = ArrowLeftIcon;
 // src/components/sidebar-section/index.tsx
 import { Fragment as Fragment6, jsx as jsx27, jsxs as jsxs20 } from "react/jsx-runtime";
 function localizedName(name2, locale) {
-  return typeof name2 === "string" ? name2 : name2[locale];
+  return getLocalizedName(name2, locale);
 }
 function matchesQuery(name2, query, locale) {
   if (!query)
@@ -10453,6 +10759,8 @@ function matchesMethodFilter(node, methodFilterList, filterStatus) {
   );
 }
 function filterSidebarNode(node, query, methodFilterList, filterStatus, locale) {
+  if (!isVisibleInLocale(node, locale))
+    return null;
   const selfMatches = matchesQuery(node.name, query, locale) && matchesMethodFilter(node, methodFilterList, filterStatus);
   const children = node.children || [];
   if (selfMatches && !filterStatus) {
@@ -10614,7 +10922,7 @@ var SidebarSection = ({
   if (!categories || categories.length <= 0) {
     return /* @__PURE__ */ jsx27(Fragment6, {});
   } else {
-    localizedSectionTitle = typeof name2 === "string" ? name2 : name2[locale];
+    localizedSectionTitle = getLocalizedName(name2, locale);
   }
   return isHamburgerMenu ? /* @__PURE__ */ jsx27(
     Box15,
@@ -13959,7 +14267,7 @@ function transformHybridToAlgolia(result) {
     }
   };
 }
-var LOCALE_SEGMENT = /^(en|es|pt)$/i;
+var LOCALE_SEGMENT = /^(en|es|pt|de|ro)$/i;
 function deriveDoctypeFromFilePath(filePath) {
   const parts = filePath.split("/").filter(Boolean);
   if (parts.length === 0)
@@ -21185,10 +21493,17 @@ var getCommunityURL = () => {
   return `https://community.vtex.com/?_ga=2.198523433.743584735.1647618303-1974737580.1645714642`;
 };
 var getNewsletterURL = (locale = "en") => {
-  return `https://vtexhelp.myvtex.com/educationnewsletter/${locale}`;
+  const newsletterLocale = locale === "pt" || locale === "es" ? locale : "en";
+  return `https://vtexhelp.myvtex.com/educationnewsletter/${newsletterLocale}`;
 };
 var getPrivacyNoticeURL = (locale = "en") => {
-  const localeMap = { en: "us-en", pt: "pt-br", es: "es-mx" };
+  const localeMap = {
+    en: "us-en",
+    pt: "pt-br",
+    es: "es-mx",
+    de: "us-en",
+    ro: "us-en"
+  };
   return `https://vtex.com/${localeMap[locale]}/trust/general-external-privacy-notice/`;
 };
 var getLinkedinURL = () => {
@@ -23444,7 +23759,9 @@ import { Flex as Flex39, Text as Text37, Box as Box45 } from "@vtex/brand-ui";
 var DATE_LOCALES = {
   en: "en-US",
   pt: "pt-BR",
-  es: "es-MX"
+  es: "es-MX",
+  de: "de-DE",
+  ro: "ro-RO"
 };
 function parseArticleDate(value) {
   if (value == null || value === "")
@@ -23579,7 +23896,7 @@ var ArticlePagination = ({
 }) => {
   const router = useRouter12();
   const contextLocale = useLocale();
-  const locale = router.locale === "pt" || router.locale === "es" || router.locale === "en" ? router.locale : contextLocale;
+  const locale = router.locale && Object.prototype.hasOwnProperty.call(messages, router.locale) ? router.locale : contextLocale;
   const previousLabel = messages[locale]["article_pagination.previous"] || "Previous";
   const nextLabel = messages[locale]["article_pagination.next"] || "Next";
   const showPrevious = !hidePaginationPrevious && Boolean(pagination?.previousDoc?.slug) && Boolean(pagination?.previousDoc?.name);

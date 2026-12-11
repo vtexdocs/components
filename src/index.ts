@@ -120,6 +120,8 @@ export {
   useTocState,
   useTocActions,
   type CategoryHrefResolver,
+  type Locale,
+  type LocalizedString,
 } from 'utils/context/libraryContext'
 export { default as SearchConfig } from 'utils/config/search-config'
 export type {

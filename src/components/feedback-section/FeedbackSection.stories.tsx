@@ -6,7 +6,7 @@ import { exampleContextProps } from 'utils/storybook-constants'
 import { ThemeProvider } from '@vtex/brand-ui'
 
 type FeedbackSectionStoryArgs = ComponentProps<typeof FeedbackSection> & {
-  locale?: 'en' | 'pt' | 'es'
+  locale?: 'en' | 'pt' | 'es' | 'de' | 'ro'
 }
 
 const meta = {
@@ -19,7 +19,7 @@ const meta = {
   argTypes: {
     locale: {
       control: 'select',
-      options: ['en', 'pt', 'es'],
+      options: ['en', 'pt', 'es', 'de', 'ro'],
       description: 'Language used for the feedback labels',
     },
   },

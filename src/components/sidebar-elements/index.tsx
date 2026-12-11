@@ -13,19 +13,29 @@ import MethodCategory from 'components/method-category'
 
 import {
   HighlightedText,
+  getLocalizedName,
   isInActivePath,
+  isVisibleInLocale,
   styleByLevelNormal,
   textStyle,
 } from './functions'
 import styles from './styles'
 import { MethodType } from 'utils/typings/types'
-import { LibraryContext } from 'utils/context/libraryContext'
+import {
+  LibraryContext,
+  type LocalizedString,
+} from 'utils/context/libraryContext'
 import { getDocumentationType } from 'utils/navigation-utils'
 
 export interface SidebarElement {
-  name: string | { en: string; pt: string; es: string }
-  /** Optional for dividers; when present, it is only a stable id. */
-  slug: string | { en: string; pt: string; es: string }
+  /** Falls back to `en` when there is no name for the current locale. */
+  name: string | LocalizedString
+  /**
+   * Optional for dividers; when present, it is only a stable id. When it is a
+   * per-locale object without an entry for the current locale, the item is
+   * not rendered for that locale.
+   */
+  slug: string | LocalizedString
   origin?: string
   type: string
   method?: MethodType
@@ -110,7 +120,7 @@ const SidebarElements = ({
   ) => navigateTo(e, getPath(slugPrefix || '', pathSuffix, slug))
 
   const ElementDivider = ({ name }: Pick<SidebarElement, 'name'>) => {
-    const localizedName: string = typeof name === 'string' ? name : name[locale]
+    const localizedName: string = getLocalizedName(name, locale)
     return (
       <Box
         as="div"
@@ -146,7 +156,7 @@ const SidebarElements = ({
     children,
     defaultOpen,
   }: SidebarElement) => {
-    const localizedName: string = typeof name === 'string' ? name : name[locale]
+    const localizedName: string = getLocalizedName(name, locale)
     const localizedSlug: string =
       typeof slug === 'string' ? slug : slug?.[locale] || ''
     const isExpandable = (children || []).length > 0
@@ -326,18 +336,19 @@ const SidebarElements = ({
   // per-category rules of the classic layout would only add noise.
   const usesDividers =
     insideDivider || !!items?.some((item) => item.type === 'divider')
+  // Items without a slug for the current locale are not rendered.
+  const visibleItems = items?.filter((item) => isVisibleInLocale(item, locale))
   const showCategoryRules =
     subItemLevel === 0 && !isHamburgerMenu && !usesDividers
 
   return (
     <Box className="sidebar-component">
-      {items?.map((item, index) => {
+      {visibleItems?.map((item, index) => {
         if (item.type === 'divider') {
           const dividerId =
             typeof item.slug === 'string'
               ? item.slug
-              : item.slug?.[locale] ??
-                (typeof item.name === 'string' ? item.name : item.name[locale])
+              : item.slug?.[locale] ?? getLocalizedName(item.name, locale)
           const dividerChildren = item.children || []
           return (
             <Fragment key={`divider-${dividerId}-${index}`}>
@@ -354,7 +365,7 @@ const SidebarElements = ({
                   insideDivider
                 />
               )}
-              {index < items.length - 1 && (
+              {index < visibleItems.length - 1 && (
                 <Box
                   aria-hidden="true"
                   sx={

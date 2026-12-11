@@ -9,7 +9,7 @@ import type { ContributorsType } from 'lib/contributors'
 import type { Item } from 'lib/table-of-contents'
 
 type ArticleRenderStoryArgs = ComponentProps<typeof ArticleRender> & {
-  locale?: 'en' | 'pt' | 'es'
+  locale?: 'en' | 'pt' | 'es' | 'de' | 'ro'
 }
 
 const avatar = (color: string, initial: string) =>
@@ -69,7 +69,7 @@ const meta = {
   argTypes: {
     locale: {
       control: 'select',
-      options: ['en', 'pt', 'es'],
+      options: ['en', 'pt', 'es', 'de', 'ro'],
       description: 'Language used for article chrome',
     },
   },

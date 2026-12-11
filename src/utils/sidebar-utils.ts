@@ -2,18 +2,22 @@ import { Section } from './typings/types'
 import { flattenJSON, getKeyByEndpoint, getParents } from './navigation-utils'
 import { useRouter } from 'next/router.js'
 import { useEffect } from 'react'
-import { ContextType } from './context/libraryContext'
+import type {
+  ContextType,
+  Locale,
+  LocalizedString,
+} from './context/libraryContext'
 
 export const getIcon = (doc: string, sections: Section[][]) => {
   return sections.flat().find((icon) => icon.id === doc || icon.title === doc)
     ?.Icon
 }
 
-type LocalizedField = string | { en: string; pt: string; es: string }
+type LocalizedField = string | LocalizedString
 
 export function resolveLocalizedName(
   value: LocalizedField | undefined,
-  locale: 'en' | 'pt' | 'es'
+  locale: Locale
 ): string {
   if (!value) return ''
   if (typeof value === 'string') return value
@@ -24,7 +28,7 @@ export function resolveLocalizedName(
 export function getSectionLabel(
   section: { id: string; title: string },
   navigation: unknown,
-  locale: 'en' | 'pt' | 'es'
+  locale: Locale
 ): string {
   if (Array.isArray(navigation)) {
     const navSection = navigation.find(

@@ -8,6 +8,7 @@ import StorefrontDevelopmentIcon from 'components/icons/storefront-development-i
 import VTEXIOAppsIcon from 'components/icons/vtex-io-apps-icon'
 import TroubleshootingIcon from 'components/icons/troubleshooting-icon'
 import { IconComponent, MethodType, Section } from './typings/types'
+import type { Locale, LocalizedString } from './context/libraryContext'
 import AddedIcon from 'components/icons/added-icon'
 import DeprecatedIcon from 'components/icons/deprecated-icon'
 import FixedIcon from 'components/icons/fixed-icon'
@@ -154,7 +155,7 @@ export const getTitleById = (sections: Section[][], id: string) => {
   return sections.flat().find((item) => item.id === id)?.title || id
 }
 
-type LocalizedField = string | { en: string; pt: string; es: string }
+type LocalizedField = string | LocalizedString
 
 type NavigationNode = {
   name?: LocalizedField
@@ -167,7 +168,7 @@ type NavigationNode = {
 
 function resolveLocalized(
   value: LocalizedField | undefined,
-  locale: 'en' | 'pt' | 'es'
+  locale: Locale
 ): string {
   if (!value) return ''
   if (typeof value === 'string') return value
@@ -189,7 +190,7 @@ function nodeContainsHit(
   node: NavigationNode,
   relativeUrl: string,
   slugPrefix: string,
-  locale: 'en' | 'pt' | 'es'
+  locale: Locale
 ): boolean {
   const slug = resolveLocalized(node.slug, locale)
   if (slug && urlMatchesSlug(relativeUrl, slugPrefix, slug)) return true
@@ -213,7 +214,7 @@ export function getSearchBreadcrumbs({
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   navigation: any
   sections: Section[][]
-  locale?: 'en' | 'pt' | 'es'
+  locale?: Locale
 }): string[] {
   const sectionTitle = getTitleById(sections, hit.doctype)
   const title = typeof hit.doctitle === 'string' ? hit.doctitle : ''

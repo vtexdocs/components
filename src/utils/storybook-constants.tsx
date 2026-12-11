@@ -4,6 +4,7 @@ import APIReferenceIcon from 'components/icons/api-reference-icon'
 import StorefrontDevelopmentIcon from 'components/icons/storefront-development-icon'
 import TroubleshootingIcon from 'components/icons/troubleshooting-icon'
 import VTEXIOAppsIcon from 'components/icons/vtex-io-apps-icon'
+import type { Locale } from './context/libraryContext'
 
 export const sections = [
   [
@@ -383,7 +384,7 @@ export const navigation = [
   },
 ]
 
-const locale: 'en' | 'pt' | 'es' = 'pt'
+const locale: Locale = 'pt'
 
 export const exampleContextProps = {
   sections: sections,
