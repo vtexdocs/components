@@ -1,5 +1,6 @@
 import { SxStyleProp } from '@vtex/brand-ui'
 import styles from './styles'
+import type { Locale, LocalizedString } from 'utils/context/libraryContext'
 
 export function HighlightedText({
   text,
@@ -31,7 +32,7 @@ export function HighlightedText({
 }
 
 type NestedSidebarNode = {
-  slug: string | { en: string; pt: string; es: string }
+  slug: string | LocalizedString
   method?: string
   endpoint?: string
   children: NestedSidebarNode[]
@@ -40,7 +41,7 @@ type NestedSidebarNode = {
 export const isInActivePath = (
   node: NestedSidebarNode,
   activeSlug: string,
-  locale: 'en' | 'pt' | 'es'
+  locale: Locale
 ): boolean => {
   const children = node.children || []
   if (!node.slug) {
@@ -55,6 +56,47 @@ export const isInActivePath = (
   if (item === activeSlug || slug === activeSlug) return true
 
   return children.some((child) => isInActivePath(child, activeSlug, locale))
+}
+
+type SidebarVisibilityNode = {
+  slug?: string | Partial<Record<Locale, string>>
+  type?: string
+  children?: SidebarVisibilityNode[]
+}
+
+/**
+ * Localized label of a navigation item. Falls back to English when the item
+ * has no name for the current locale.
+ */
+export const getLocalizedName = (
+  name: string | Partial<Record<Locale, string>> | undefined,
+  locale: Locale
+): string => {
+  if (!name) return ''
+  if (typeof name === 'string') return name
+  return name[locale] ?? name.en ?? ''
+}
+
+/**
+ * Whether a navigation item is shown for the given locale. An item whose
+ * `slug` is a per-locale object without an entry for the locale is hidden, so
+ * a page can exist in some languages only. String slugs are always shown.
+ * A divider is hidden when it has children and none of them is shown.
+ */
+export const isVisibleInLocale = (
+  node: SidebarVisibilityNode,
+  locale: Locale
+): boolean => {
+  if (node.type === 'divider') {
+    const children = node.children || []
+    return (
+      children.length === 0 ||
+      children.some((child) => isVisibleInLocale(child, locale))
+    )
+  }
+  const { slug } = node
+  if (!slug || typeof slug !== 'object') return true
+  return slug[locale] != null
 }
 
 export const styleByLevelNormal = (isHamburgerMenu = false) => {

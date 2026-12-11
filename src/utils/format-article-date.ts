@@ -1,7 +1,11 @@
-export const DATE_LOCALES: Record<'en' | 'pt' | 'es', string> = {
+import type { Locale } from './context/libraryContext'
+
+export const DATE_LOCALES: Record<Locale, string> = {
   en: 'en-US',
   pt: 'pt-BR',
   es: 'es-MX',
+  de: 'de-DE',
+  ro: 'ro-RO',
 }
 
 export type ArticleDateStyle = 'long' | 'medium' | 'short'
@@ -14,7 +18,7 @@ export function parseArticleDate(value: unknown) {
 
 export function formatArticleDate(
   date: Date,
-  locale: 'en' | 'pt' | 'es',
+  locale: Locale,
   style: ArticleDateStyle
 ) {
   return new Intl.DateTimeFormat(DATE_LOCALES[locale], {
@@ -30,7 +34,7 @@ export function formatArticleDate(
 
 export function formatArticleDateValue(
   value: unknown,
-  locale: 'en' | 'pt' | 'es',
+  locale: Locale,
   style: ArticleDateStyle
 ) {
   const date = parseArticleDate(value)

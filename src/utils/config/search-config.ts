@@ -663,7 +663,7 @@ function transformHybridToAlgolia(result: any): any {
   }
 }
 
-const LOCALE_SEGMENT = /^(en|es|pt)$/i
+const LOCALE_SEGMENT = /^(en|es|pt|de|ro)$/i
 
 /**
  * Derives the doctype id from a filePath returned by the Hybrid Search upstream.

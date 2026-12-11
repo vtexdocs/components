@@ -7,7 +7,7 @@ import { ThemeProvider } from '@vtex/brand-ui'
 import { Item } from 'lib/table-of-contents/TableOfContents.types'
 
 type OnThisPageStoryArgs = ComponentProps<typeof OnThisPage> & {
-  locale?: 'en' | 'pt' | 'es'
+  locale?: 'en' | 'pt' | 'es' | 'de' | 'ro'
 }
 
 const headingList: Item[] = [
@@ -44,7 +44,7 @@ const meta = {
   argTypes: {
     locale: {
       control: 'select',
-      options: ['en', 'pt', 'es'],
+      options: ['en', 'pt', 'es', 'de', 'ro'],
       description: 'Language used for the on this page labels',
     },
   },

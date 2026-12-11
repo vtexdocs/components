@@ -1,3 +1,5 @@
+import type { Locale } from './context/libraryContext'
+
 export const getFeedbackURL = (currentUrl?: string) => {
   const encodedUrl = currentUrl ? encodeURIComponent(currentUrl) : ''
   return `https://docs.google.com/forms/d/e/1FAIpQLSfmnotPvPjw-SjiE7lt2Nt3RQgNUe10ixXZmuO2v9enOJReoQ/viewform?entry.1972292648=developers.vtex.com&entry.1799503232=${encodedUrl}`
@@ -27,12 +29,21 @@ export const getSupportURL = () => {
   return 'https://help.vtex.com/en/support'
 }
 
-export const getNewsletterURL = (locale: 'en' | 'pt' | 'es' = 'en') => {
-  return `https://vtexhelp.myvtex.com/educationnewsletter/${locale}`
+export const getNewsletterURL = (locale: Locale = 'en') => {
+  // There is no localized newsletter page for de/ro, so they use English.
+  const newsletterLocale = locale === 'pt' || locale === 'es' ? locale : 'en'
+  return `https://vtexhelp.myvtex.com/educationnewsletter/${newsletterLocale}`
 }
 
-export const getPrivacyNoticeURL = (locale: 'en' | 'pt' | 'es' = 'en') => {
-  const localeMap = { en: 'us-en', pt: 'pt-br', es: 'es-mx' }
+export const getPrivacyNoticeURL = (locale: Locale = 'en') => {
+  // There is no localized privacy notice for de/ro, so they use English.
+  const localeMap: Record<Locale, string> = {
+    en: 'us-en',
+    pt: 'pt-br',
+    es: 'es-mx',
+    de: 'us-en',
+    ro: 'us-en',
+  }
   return `https://vtex.com/${localeMap[locale]}/trust/general-external-privacy-notice/`
 }
 

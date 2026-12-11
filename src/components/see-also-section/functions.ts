@@ -3,6 +3,7 @@ import { getSectionLabel } from 'utils/sidebar-utils'
 import PaperIcon from 'components/icons/paper-icon'
 import type { DocumentProps } from 'components/documentation-card'
 import type { Section } from 'utils/typings/types'
+import type { Locale } from 'utils/context/libraryContext'
 
 export type SeeAlsoDoc = {
   url: string
@@ -11,7 +12,7 @@ export type SeeAlsoDoc = {
 }
 
 type CreateDocOptions = {
-  locale?: 'en' | 'pt' | 'es'
+  locale?: Locale
   navigation?: unknown
 }
 

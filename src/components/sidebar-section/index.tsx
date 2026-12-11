@@ -11,6 +11,10 @@ import {
 
 import styles from './styles'
 import { SidebarElement } from '../sidebar-elements'
+import {
+  getLocalizedName,
+  isVisibleInLocale,
+} from '../sidebar-elements/functions'
 import SectionFilter from '../sidebar-section-filter'
 import SideBarElements from '../sidebar-elements'
 import SearchIcon from 'components/icons/search-icon'
@@ -18,12 +22,17 @@ import CloseIcon from 'components/icons/close-icon'
 import SideBarToggleIcon from 'components/icons/sidebar-toggle-icon'
 import ArrowLeftIcon from 'components/icons/arrow-left-icon'
 import { getIcon } from 'utils/sidebar-utils'
-import { LibraryContext, useLocale } from 'utils/context/libraryContext'
+import {
+  LibraryContext,
+  useLocale,
+  type Locale,
+  type LocalizedString,
+} from 'utils/context/libraryContext'
 import { messages } from 'utils/get-message'
 
 export interface SidebarSectionProps {
   documentation: string
-  name: string | { en: string; es: string; pt: string }
+  name: string | LocalizedString
   categories: SidebarElement[]
   slugPrefix: string
   isHamburgerMenu: boolean
@@ -34,17 +43,14 @@ type MethodFilter = {
   active: boolean
 }
 
-function localizedName(
-  name: SidebarElement['name'],
-  locale: 'en' | 'pt' | 'es'
-): string {
-  return typeof name === 'string' ? name : name[locale]
+function localizedName(name: SidebarElement['name'], locale: Locale): string {
+  return getLocalizedName(name, locale)
 }
 
 function matchesQuery(
   name: SidebarElement['name'],
   query: string,
-  locale: 'en' | 'pt' | 'es'
+  locale: Locale
 ): boolean {
   if (!query) return true
   return localizedName(name, locale).toLowerCase().includes(query)
@@ -66,8 +72,9 @@ function filterSidebarNode(
   query: string,
   methodFilterList: MethodFilter[],
   filterStatus: boolean,
-  locale: 'en' | 'pt' | 'es'
+  locale: Locale
 ): SidebarElement | null {
+  if (!isVisibleInLocale(node, locale)) return null
   const selfMatches =
     matchesQuery(node.name, query, locale) &&
     matchesMethodFilter(node, methodFilterList, filterStatus)
@@ -127,7 +134,7 @@ function filterSidebarCategories(
   searchValue: string,
   methodFilterList: MethodFilter[],
   filterStatus: boolean,
-  locale: 'en' | 'pt' | 'es'
+  locale: Locale
 ): SidebarElement[] | undefined {
   if (!categories?.length || (!filterStatus && searchValue === '')) {
     return categories
@@ -271,7 +278,7 @@ const SidebarSection = ({
   if (!categories || categories.length <= 0) {
     return <></>
   } else {
-    localizedSectionTitle = typeof name === 'string' ? name : name[locale]
+    localizedSectionTitle = getLocalizedName(name, locale)
   }
 
   return isHamburgerMenu ? (

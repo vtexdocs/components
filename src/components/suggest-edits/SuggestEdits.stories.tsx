@@ -6,7 +6,7 @@ import LibraryContextProvider from 'utils/context/libraryContext'
 import { exampleContextProps } from 'utils/storybook-constants'
 
 type SuggestEditsStoryArgs = ComponentProps<typeof SuggestEdits> & {
-  locale?: 'en' | 'pt' | 'es'
+  locale?: 'en' | 'pt' | 'es' | 'de' | 'ro'
 }
 
 const meta = {
@@ -19,7 +19,7 @@ const meta = {
   argTypes: {
     locale: {
       control: 'select',
-      options: ['en', 'pt', 'es'],
+      options: ['en', 'pt', 'es', 'de', 'ro'],
       description: 'Language used for the edit label',
     },
   },

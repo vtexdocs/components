@@ -7,7 +7,7 @@ import { ThemeProvider } from '@vtex/brand-ui'
 import { ContributorsType } from './Contributors.types'
 
 type ContributorsStoryArgs = ComponentProps<typeof Contributors> & {
-  locale?: 'en' | 'pt' | 'es'
+  locale?: 'en' | 'pt' | 'es' | 'de' | 'ro'
 }
 
 const avatar = (color: string, initial: string) =>
@@ -52,7 +52,7 @@ const meta = {
   argTypes: {
     locale: {
       control: 'select',
-      options: ['en', 'pt', 'es'],
+      options: ['en', 'pt', 'es', 'de', 'ro'],
       description: 'Language used for the contributors labels',
     },
   },

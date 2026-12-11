@@ -8,7 +8,7 @@ import FeedbackSection from 'components/feedback-section'
 import { Item } from './TableOfContents.types'
 
 type TableOfContentsStoryArgs = ComponentProps<typeof TableOfContents> & {
-  locale?: 'en' | 'pt' | 'es'
+  locale?: 'en' | 'pt' | 'es' | 'de' | 'ro'
 }
 
 const headingList: Item[] = [
@@ -43,7 +43,7 @@ const meta = {
   argTypes: {
     locale: {
       control: 'select',
-      options: ['en', 'pt', 'es'],
+      options: ['en', 'pt', 'es', 'de', 'ro'],
       description: 'Language used for the table of contents title',
     },
   },

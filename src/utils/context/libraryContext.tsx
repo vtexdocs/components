@@ -12,7 +12,15 @@ import { SWRConfig } from 'swr'
 import { Item } from 'lib/table-of-contents/TableOfContents.types'
 import { Section } from 'utils/typings/types'
 
-export type Locale = 'en' | 'pt' | 'es'
+export type Locale = 'en' | 'pt' | 'es' | 'de' | 'ro'
+
+/**
+ * A value localized per locale, as used by navigation `name`/`slug` fields.
+ * `en`, `pt` and `es` keep their original shape; newer locales are optional.
+ */
+export type LocalizedString = { en: string; pt: string; es: string } & Partial<
+  Record<Exclude<Locale, 'en' | 'pt' | 'es'>, string>
+>
 
 export type ActiveItem = {
   item: string

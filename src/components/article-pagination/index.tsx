@@ -3,7 +3,7 @@ import Link from 'next/link.js'
 import { useRouter } from 'next/router.js'
 import { Flex, Text, Box } from '@vtex/brand-ui'
 
-import { useLocale } from 'utils/context/libraryContext'
+import { useLocale, type Locale } from 'utils/context/libraryContext'
 import { formatArticleDateValue } from 'utils/format-article-date'
 import { messages } from 'utils/get-message'
 import styles from './styles'
@@ -37,9 +37,10 @@ const ArticlePagination = ({
 }: ArticlePaginationProps) => {
   const router = useRouter()
   const contextLocale = useLocale()
-  const locale =
-    router.locale === 'pt' || router.locale === 'es' || router.locale === 'en'
-      ? router.locale
+  const locale: Locale =
+    router.locale &&
+    Object.prototype.hasOwnProperty.call(messages, router.locale)
+      ? (router.locale as Locale)
       : contextLocale
   const previousLabel =
     messages[locale]['article_pagination.previous'] || 'Previous'

@@ -566,6 +566,95 @@ type SuggestEditsProps = {
 };
 declare const SuggestEdits: ({ urlToEdit, small, sx, }: SuggestEditsProps) => react_jsx_runtime.JSX.Element;
 
+type Locale = 'en' | 'pt' | 'es' | 'de' | 'ro';
+/**
+ * A value localized per locale, as used by navigation `name`/`slug` fields.
+ * `en`, `pt` and `es` keep their original shape; newer locales are optional.
+ */
+type LocalizedString = {
+    en: string;
+    pt: string;
+    es: string;
+} & Partial<Record<Exclude<Locale, 'en' | 'pt' | 'es'>, string>>;
+type ActiveItem = {
+    item: string;
+    subItem: string;
+};
+type LocaleContextType = {
+    locale: Locale;
+};
+/**
+ * Returns the URL of a category cover page, or `null` when the category has
+ * no cover and should only expand/collapse in the sidebar.
+ */
+type CategoryHrefResolver = (category: {
+    slug: string;
+    slugPrefix: string;
+}) => string | null | undefined;
+type TocStateContextType = {
+    headingItems: Item[];
+    activeItem: ActiveItem;
+};
+type TocActionsContextType = {
+    setHeadingItems: Dispatch<SetStateAction<Item[]>>;
+    setActiveItem: Dispatch<SetStateAction<ActiveItem>>;
+    goToPreviousItem: () => void;
+    goToPreviousSubItem: () => void;
+    onHeadingEnter: (slug: string) => void;
+    onHeadingLeave: (slug: string, entry: IntersectionObserverEntry, y: number) => void;
+    onSubHeadingEnter: (slug: string) => void;
+    onSubHeadingLeave: (slug: string, entry: IntersectionObserverEntry, y: number) => void;
+};
+/** Sidebar, preview, and locale. Does not include TOC scroll-spy state. */
+type ContextType = {
+    isEditorPreview: boolean;
+    sidebarSectionHidden: boolean;
+    activeSectionName: string;
+    activeSidebarElement: string;
+    sidebarDataMaster: any;
+    sidebarElementStatus: Map<string, boolean>;
+    setSidebarDataMaster: Dispatch<SetStateAction<any>>;
+    setIsEditorPreview: Dispatch<SetStateAction<boolean>>;
+    setSidebarSectionHidden: Dispatch<SetStateAction<boolean>>;
+    setActiveSectionName: Dispatch<SetStateAction<string>>;
+    setActiveSidebarElement: Dispatch<SetStateAction<string>>;
+    toggleSidebarElementStatus: (title: string, currentlyOpen?: boolean) => void;
+    openSidebarElement: (title: string) => void;
+    closeSidebarElements: (parentsArray: string[]) => void;
+    setOpenSidebarElements: (parentsArray: string[]) => void;
+    sidebarSections: Section[][];
+    setSidebarSections: Dispatch<SetStateAction<Section[][]>>;
+    hamburguerSections: Section[][];
+    setHamburguerSections: Dispatch<SetStateAction<Section[][]>>;
+    locale: Locale;
+    /** When omitted, sidebar categories only expand/collapse. */
+    getCategoryHref?: CategoryHrefResolver;
+};
+interface Props extends Partial<ContextType> {
+    children: ReactNode;
+    /** The navigation array containing the list of documentations shown in the sidebar. */
+    fallback?: any;
+    /** Documentation sections, the same sections that divide the fallback. */
+    sections: Section[][];
+    /** Whether is a branch preview or not. */
+    isPreview: boolean;
+    /** The section currently selected. */
+    sectionSelected: string;
+    /** The sections to be used on the hamburguer menu */
+    hamburguerMenuSections: Section[][];
+    /** The portal language. The default is english. */
+    locale?: Locale;
+}
+declare const LocaleContext: react.Context<LocaleContextType>;
+declare const TocStateContext: react.Context<TocStateContextType>;
+declare const TocActionsContext: react.Context<TocActionsContextType>;
+declare const LibraryContext: react.Context<ContextType>;
+declare const useLocale: () => Locale;
+declare const useTocState: () => TocStateContextType;
+declare const useTocActions: () => TocActionsContextType;
+/** Provider for docs UI state. Locale, TOC scroll-spy, and sidebar are separate contexts so article scroll does not re-render the page. */
+declare const LibraryContextProvider: ({ children, ...props }: Props) => react_jsx_runtime.JSX.Element;
+
 type SeeAlsoDoc = {
     url: string;
     title?: string;
@@ -661,86 +750,6 @@ declare function collectTroubleshootingFilterOptions<T extends Pick<Troubleshoot
 };
 
 declare const getDaysElapsed: (date: Date) => number;
-
-type Locale = 'en' | 'pt' | 'es';
-type ActiveItem = {
-    item: string;
-    subItem: string;
-};
-type LocaleContextType = {
-    locale: Locale;
-};
-/**
- * Returns the URL of a category cover page, or `null` when the category has
- * no cover and should only expand/collapse in the sidebar.
- */
-type CategoryHrefResolver = (category: {
-    slug: string;
-    slugPrefix: string;
-}) => string | null | undefined;
-type TocStateContextType = {
-    headingItems: Item[];
-    activeItem: ActiveItem;
-};
-type TocActionsContextType = {
-    setHeadingItems: Dispatch<SetStateAction<Item[]>>;
-    setActiveItem: Dispatch<SetStateAction<ActiveItem>>;
-    goToPreviousItem: () => void;
-    goToPreviousSubItem: () => void;
-    onHeadingEnter: (slug: string) => void;
-    onHeadingLeave: (slug: string, entry: IntersectionObserverEntry, y: number) => void;
-    onSubHeadingEnter: (slug: string) => void;
-    onSubHeadingLeave: (slug: string, entry: IntersectionObserverEntry, y: number) => void;
-};
-/** Sidebar, preview, and locale. Does not include TOC scroll-spy state. */
-type ContextType = {
-    isEditorPreview: boolean;
-    sidebarSectionHidden: boolean;
-    activeSectionName: string;
-    activeSidebarElement: string;
-    sidebarDataMaster: any;
-    sidebarElementStatus: Map<string, boolean>;
-    setSidebarDataMaster: Dispatch<SetStateAction<any>>;
-    setIsEditorPreview: Dispatch<SetStateAction<boolean>>;
-    setSidebarSectionHidden: Dispatch<SetStateAction<boolean>>;
-    setActiveSectionName: Dispatch<SetStateAction<string>>;
-    setActiveSidebarElement: Dispatch<SetStateAction<string>>;
-    toggleSidebarElementStatus: (title: string, currentlyOpen?: boolean) => void;
-    openSidebarElement: (title: string) => void;
-    closeSidebarElements: (parentsArray: string[]) => void;
-    setOpenSidebarElements: (parentsArray: string[]) => void;
-    sidebarSections: Section[][];
-    setSidebarSections: Dispatch<SetStateAction<Section[][]>>;
-    hamburguerSections: Section[][];
-    setHamburguerSections: Dispatch<SetStateAction<Section[][]>>;
-    locale: Locale;
-    /** When omitted, sidebar categories only expand/collapse. */
-    getCategoryHref?: CategoryHrefResolver;
-};
-interface Props extends Partial<ContextType> {
-    children: ReactNode;
-    /** The navigation array containing the list of documentations shown in the sidebar. */
-    fallback?: any;
-    /** Documentation sections, the same sections that divide the fallback. */
-    sections: Section[][];
-    /** Whether is a branch preview or not. */
-    isPreview: boolean;
-    /** The section currently selected. */
-    sectionSelected: string;
-    /** The sections to be used on the hamburguer menu */
-    hamburguerMenuSections: Section[][];
-    /** The portal language. The default is english. */
-    locale?: Locale;
-}
-declare const LocaleContext: react.Context<LocaleContextType>;
-declare const TocStateContext: react.Context<TocStateContextType>;
-declare const TocActionsContext: react.Context<TocActionsContextType>;
-declare const LibraryContext: react.Context<ContextType>;
-declare const useLocale: () => Locale;
-declare const useTocState: () => TocStateContextType;
-declare const useTocActions: () => TocActionsContextType;
-/** Provider for docs UI state. Locale, TOC scroll-spy, and sidebar are separate contexts so article scroll does not re-render the page. */
-declare const LibraryContextProvider: ({ children, ...props }: Props) => react_jsx_runtime.JSX.Element;
 
 interface AlgoliaConfig {
     appId: string;
@@ -934,4 +943,4 @@ declare const LikeIcon: (props: IconProps) => react_jsx_runtime.JSX.Element;
 
 declare const LikeSelectedIcon: (props: IconProps) => react_jsx_runtime.JSX.Element;
 
-export { APIGuidesIcon, APIReferenceIcon, AddedIcon, type AlgoliaConfig, AnnouncementBar, type AnnouncementBarAction, type AnnouncementBarProps, type AnnouncementBarType, AnnouncementIcon, AppDevelopmentIcon, ArrowLeftIcon, ArrowRightIcon, ArticleIndexing, type ArticleIndexingItem, type ArticleIndexingProps, ArticlePagination, type ArticlePaginationData, type ArticlePaginationDoc, type ArticlePaginationProps, ArticleRender, type ArticleRenderProps, AskAIMenu, type AskAIMenuProps, type AskAIProvider, AskAssistant, type AskAssistantExampleCategory, type AskAssistantFeedback, type AskAssistantProps, type AssistantStreamEvent, type AssistantStreamHandler, Author, type AuthorProps, Breadcrumb, type BreadcrumbItem, type BreadcrumbProps, BreakingChangeIcon, Card, type CardProps, CaretIcon, type CategoryHrefResolver, ChatGPTIcon, type ChatMessage, CheckboxIcon, ChipFilter, type ChipFilterCategory, type ChipFilterProps, ClaudeIcon, CloseFilterIcon, CloseIcon, CollapseIcon, CommunityIcon, Contributors, type ContributorsProps, type ContributorsType, CookieBar, CopilotIcon, CopyButton, type CopyButtonProps, CopyHeadingLink, type CopyHeadingLinkProps, CopyIcon, CopyLinkButton, DEFAULT_ASK_ASSISTANT_EXAMPLES, DateText, type DateTextProps, DeprecatedIcon, DeveloperPortalIcon, type DocPath, DocumentationUpdatesIcon, DropdownMenu, type DropdownMenuProps, EditIcon, EmailIcon, ExpandIcon, ExpandedResultsIcon, FAQIcon, FacebookCircleIcon, FacebookIcon, FeedbackModal, type FeedbackModalPayload, type FeedbackModalProps, FeedbackSection, type FeedbackSectionProps, ListingFilter as Filter, type FilterGroup, FilterIcon, type FilterOption, FixedIcon, Footer, type FooterLink, type FooterProps, type FooterVariant, GearTroubleshootingIcon, GeminiIcon, GithubIcon, GraphIcon, GridIcon, HamburgerMenu, Header, type HeaderProps, type HeaderVariant, HelpCenterIcon, type HistoryConversation, type HybridSearchConfig, ImprovedIcon, InfoIcon, Input, InsertAccountName, type InsertAccountNameProps, IgIcon as InstagramIcon, type Item, KnownIssueIcon as KnownIssuesIcon, LibraryContext, LibraryContextProvider, LikeIcon, LikeSelectedIcon, LinkIcon, LinkedinCircleIcon, LinkedinIcon, ListingFilter, type ListingFilterLabels, type ListingFilterProps, type ListingFilterSelection, LocaleContext, LongArrowIcon, _default as MarkdownRenderer, MegaphoneIcon, MenuIcon, MobileSearch, type MobileSearchProps, NewChatIcon, NewIcon, OnThisPage, type OnThisPageProps, PaperIcon, type ProcessStep, RefreshIcon, ReleaseNotesIcon, RemovedIcon, ResizeIcon, Search, type SearchBackendConfig, SearchConfig, SearchIcon, SearchInput, type SearchInputProps, type Section, type SeeAlsoDoc, SeeAlsoSection, type SeeAlsoSectionProps, SendIcon, ShareButton, ShareIcon, SideBarToggleIcon, Sidebar, SparkleIcon, StartHereIcon, StorefrontDevelopmentIcon, SubscriptionList, SuggestEdits, type SuggestEditsProps, TableOfContents, Tag, type TagColor, type TagProps, TimeToRead, type TimeToReadProps, TocActionsContext, TocStateContext, Tooltip, TrashcanIcon, TroubleshootingCard, type TroubleshootingCardProps, type TroubleshootingCardVariant, type TroubleshootingFilterState, TroubleshootingIcon, type TroubleshootingItem, TutorialsIcon, TwitterCircleIcon, TwitterIcon, VTEXDevPortalIcon, VTEXHelpCenterIcon, VTEXIOAppsIcon, VTEXLogoFooter, WarningIcon, Card as WhatsNextCard, type WhatsNextDataElement, YoutubeIcon, collectTroubleshootingFilterOptions, filterTroubleshootingItems, getDaysElapsed, useLocale, useTocActions, useTocState };
+export { APIGuidesIcon, APIReferenceIcon, AddedIcon, type AlgoliaConfig, AnnouncementBar, type AnnouncementBarAction, type AnnouncementBarProps, type AnnouncementBarType, AnnouncementIcon, AppDevelopmentIcon, ArrowLeftIcon, ArrowRightIcon, ArticleIndexing, type ArticleIndexingItem, type ArticleIndexingProps, ArticlePagination, type ArticlePaginationData, type ArticlePaginationDoc, type ArticlePaginationProps, ArticleRender, type ArticleRenderProps, AskAIMenu, type AskAIMenuProps, type AskAIProvider, AskAssistant, type AskAssistantExampleCategory, type AskAssistantFeedback, type AskAssistantProps, type AssistantStreamEvent, type AssistantStreamHandler, Author, type AuthorProps, Breadcrumb, type BreadcrumbItem, type BreadcrumbProps, BreakingChangeIcon, Card, type CardProps, CaretIcon, type CategoryHrefResolver, ChatGPTIcon, type ChatMessage, CheckboxIcon, ChipFilter, type ChipFilterCategory, type ChipFilterProps, ClaudeIcon, CloseFilterIcon, CloseIcon, CollapseIcon, CommunityIcon, Contributors, type ContributorsProps, type ContributorsType, CookieBar, CopilotIcon, CopyButton, type CopyButtonProps, CopyHeadingLink, type CopyHeadingLinkProps, CopyIcon, CopyLinkButton, DEFAULT_ASK_ASSISTANT_EXAMPLES, DateText, type DateTextProps, DeprecatedIcon, DeveloperPortalIcon, type DocPath, DocumentationUpdatesIcon, DropdownMenu, type DropdownMenuProps, EditIcon, EmailIcon, ExpandIcon, ExpandedResultsIcon, FAQIcon, FacebookCircleIcon, FacebookIcon, FeedbackModal, type FeedbackModalPayload, type FeedbackModalProps, FeedbackSection, type FeedbackSectionProps, ListingFilter as Filter, type FilterGroup, FilterIcon, type FilterOption, FixedIcon, Footer, type FooterLink, type FooterProps, type FooterVariant, GearTroubleshootingIcon, GeminiIcon, GithubIcon, GraphIcon, GridIcon, HamburgerMenu, Header, type HeaderProps, type HeaderVariant, HelpCenterIcon, type HistoryConversation, type HybridSearchConfig, ImprovedIcon, InfoIcon, Input, InsertAccountName, type InsertAccountNameProps, IgIcon as InstagramIcon, type Item, KnownIssueIcon as KnownIssuesIcon, LibraryContext, LibraryContextProvider, LikeIcon, LikeSelectedIcon, LinkIcon, LinkedinCircleIcon, LinkedinIcon, ListingFilter, type ListingFilterLabels, type ListingFilterProps, type ListingFilterSelection, type Locale, LocaleContext, type LocalizedString, LongArrowIcon, _default as MarkdownRenderer, MegaphoneIcon, MenuIcon, MobileSearch, type MobileSearchProps, NewChatIcon, NewIcon, OnThisPage, type OnThisPageProps, PaperIcon, type ProcessStep, RefreshIcon, ReleaseNotesIcon, RemovedIcon, ResizeIcon, Search, type SearchBackendConfig, SearchConfig, SearchIcon, SearchInput, type SearchInputProps, type Section, type SeeAlsoDoc, SeeAlsoSection, type SeeAlsoSectionProps, SendIcon, ShareButton, ShareIcon, SideBarToggleIcon, Sidebar, SparkleIcon, StartHereIcon, StorefrontDevelopmentIcon, SubscriptionList, SuggestEdits, type SuggestEditsProps, TableOfContents, Tag, type TagColor, type TagProps, TimeToRead, type TimeToReadProps, TocActionsContext, TocStateContext, Tooltip, TrashcanIcon, TroubleshootingCard, type TroubleshootingCardProps, type TroubleshootingCardVariant, type TroubleshootingFilterState, TroubleshootingIcon, type TroubleshootingItem, TutorialsIcon, TwitterCircleIcon, TwitterIcon, VTEXDevPortalIcon, VTEXHelpCenterIcon, VTEXIOAppsIcon, VTEXLogoFooter, WarningIcon, Card as WhatsNextCard, type WhatsNextDataElement, YoutubeIcon, collectTroubleshootingFilterOptions, filterTroubleshootingItems, getDaysElapsed, useLocale, useTocActions, useTocState };
